@@ -18,6 +18,11 @@ export default function LayoutPage02({
     <html lang="en">
       <body className={`${geist.variable}`}>
         <div className="w-full">Da second page</div>
+        <button className="btn btn-primary">This is a button</button>
+    <button className="btn btn-primary">This is a button</button>
+    <button className="btn btn-secondary">This is a button</button>
+    <button className="btn btn-primary">This is a button</button>
+    <button className="btn btn-ghost">This is a button</button>
         {children}
       </body>
     </html>
